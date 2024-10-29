@@ -10,3 +10,5 @@
 | [2.5 - Traits](https://github.com/wrmungas/clara/wiki/2.5-%E2%80%90-Traits) |
 | [2.6 - Templating](https://github.com/wrmungas/clara/wiki/2.6-%E2%80%90-Templating) |
 | [2.7 - Namespaces and Modules](https://github.com/wrmungas/clara/wiki/2.7-%E2%80%90-Namespaces-and-Modules) |
+
+[Home](https://github.com/wrmungas/clara/wiki)
